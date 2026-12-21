@@ -13,3 +13,5 @@
 用 Node 22.18+ 设置 `MAKEFUN_OUTPUT_DIR` 为新目录并运行 `node main.ts` 可生成本地 dossier。Three.js 已内嵌于单文件游戏；比赛 kit helper 原样 vendored 于 `vendor/makefun-game.ts`。
 
 开发记录（脱敏）见上级目录 transcripts.md。按 Xian 指令交咕咕提交，钱包签名 Xian 本人点。
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200) [![rank](https://make.fun/badge/best-flight-game-20261220-1200/zsxflytolyy/phantom-sky-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200) [![reward](https://make.fun/badge/best-flight-game-20261220-1200/zsxflytolyy/phantom-sky-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
